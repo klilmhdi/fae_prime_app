@@ -1,0 +1,3 @@
+class PrimaryFunctions {
+  const PrimaryFunctions();
+}
